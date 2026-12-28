@@ -1,4 +1,4 @@
-import type { calculate } from '../../server/src/totals';
+import type { calculate } from './totals';
 import type { Form } from './CreateInvoice';
 
 export interface Business { name: string; email?: string; phone?: string; address?: string; website?: string; logo?: string }

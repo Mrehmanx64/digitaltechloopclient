@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import type { calculate } from '../../server/src/totals';
+import type { calculate } from './totals';
 import { api, download } from './api';
 import type { Form } from './CreateInvoice';
 import Preview, { type Business } from './Preview';

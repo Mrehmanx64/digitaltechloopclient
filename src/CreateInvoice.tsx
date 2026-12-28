@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import { api, download } from './api';
 import { useFieldArray, useForm, useWatch } from 'react-hook-form';
-import { calculate, type TotalsInput } from '../../server/src/totals';
+import { calculate, type TotalsInput } from './totals';
 import Preview, { type Business } from './Preview';
 
 const day = (offset = 0) => new Date(Date.now() + (6 + offset * 24) * 3600e3).toISOString().slice(0, 10);
